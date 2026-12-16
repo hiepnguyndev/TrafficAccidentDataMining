@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82F54B-C417-6B27-E633-EA101843C270}|TaiNanGT_OLAP.dwproj|D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2A82F54B-C417-6B27-E633-EA101843C270}|TaiNanGT_OLAP.dwproj|solutionrelative:Tai Nan GT DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82F54B-C417-6B27-E633-EA101843C270}|TaiNanGT_OLAP.dwproj|D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2A82F54B-C417-6B27-E633-EA101843C270}|TaiNanGT_OLAP.dwproj|solutionrelative:Tai Nan GT DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tai Nan GT DW.cube [Design]",
+              "DocumentMoniker": "D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.cube",
+              "RelativeDocumentMoniker": "Tai Nan GT DW.cube",
+              "ToolTip": "D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.cube [Design]",
+              "RelativeToolTip": "Tai Nan GT DW.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T09:13:07.839Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tai Nan GT DW.dsv [Design]",
+              "DocumentMoniker": "D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.dsv",
+              "RelativeDocumentMoniker": "Tai Nan GT DW.dsv",
+              "ToolTip": "D:\\TrafficAccidentDataMining\\TaiNanGT_OLAP\\Tai Nan GT DW.dsv [Design]",
+              "RelativeToolTip": "Tai Nan GT DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T09:12:58.816Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

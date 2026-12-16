@@ -1,0 +1,902 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="17456533-1534-402b-95bd-eab61489dfda" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Tai Nan GT DW</ID>
+  <Name>Tai Nan GT DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="22" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-8231" scrolltop="3357" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="23643" y="11261" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimThoiGian" left="11424" top="8694" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimThoiGian" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDiaDiem" left="11424" top="4347" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimDiaDiem" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="3067" top="359" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimHinhThucVaCham" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactTaiNan" left="5510" top="8067" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3514" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000ba0d000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_FactTaiNan" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="87" top="19187" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3217" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000910c000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimPhuongTien" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDieuKienDuong" left="110" top="7060" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimDieuKienDuong" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="5704" top="19187" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3344" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000100d00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimNguyenNhan" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimLoaiDuong" left="20" top="11767" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3090" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000120c000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimLoaiDuong" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="8467" top="0" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimGio" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimMucDo" left="11424" top="14481" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimMucDo" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" left="11448" top="19187" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="3000" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_DimThoiTiet" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8724" top="9988" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="3000" height="879" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__DateK__60A75C0F]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="4" sourceattachpoint="14" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11424" y="10387" />
+              <point x="10224" y="10387" />
+              <point x="10224" y="10567" />
+              <point x="9024" y="10567" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8724" top="4921" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="4296" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__DiaDi__628FA481]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="4" sourceattachpoint="12" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11424" y="5320" />
+              <point x="10224" y="5320" />
+              <point x="10224" y="8917" />
+              <point x="9024" y="8917" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4168" top="1448" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="2299" height="6919" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__HinhT__656C112C]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="4" sourceattachpoint="5" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4567" y="1947" />
+              <point x="4567" y="5007" />
+              <point x="6167" y="5007" />
+              <point x="6167" y="8067" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1296" top="12767" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="4621" height="6920" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__Phuon__6477ECF3]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="4" sourceattachpoint="4" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1695" y="19187" />
+              <point x="1695" y="16127" />
+              <point x="5617" y="16127" />
+              <point x="5617" y="13067" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6967" top="12767" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="809" height="6920" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__Nguye__6754599E]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="4" sourceattachpoint="4" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7376" y="19187" />
+              <point x="7376" y="16127" />
+              <point x="7267" y="16127" />
+              <point x="7267" y="13067" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2810" top="7814" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="3000" height="1953" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__DieuK__68487DD7]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="4" sourceattachpoint="13" destattachpoint="18" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3110" y="8213" />
+              <point x="4310" y="8213" />
+              <point x="4310" y="9467" />
+              <point x="5510" y="9467" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8617" top="12767" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="4731" height="6920" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__ThoiT__66603565]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="11" destid="4" sourceattachpoint="4" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12948" y="19187" />
+              <point x="12948" y="16127" />
+              <point x="8917" y="16127" />
+              <point x="8917" y="13067" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8724" top="11917" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="3000" height="4117" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__MucDo__693CA210]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="4" sourceattachpoint="12" destattachpoint="29" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11424" y="15634" />
+              <point x="10224" y="15634" />
+              <point x="10224" y="12217" />
+              <point x="9024" y="12217" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2810" top="10817" logicalid="20" controlid="20" masterid="0" hint1="0" hint2="0" width="3000" height="2503" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__LoaiD__6383C8BA]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="4" sourceattachpoint="13" destattachpoint="24" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3110" y="12920" />
+              <point x="4310" y="12920" />
+              <point x="4310" y="11117" />
+              <point x="5510" y="11117" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7517" top="1448" logicalid="21" controlid="21" masterid="0" hint1="0" hint2="0" width="2850" height="6919" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactTaiNa__GioKe__619B8048]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="4" sourceattachpoint="5" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9967" y="1947" />
+              <point x="9967" y="5007" />
+              <point x="7817" y="5007" />
+              <point x="7817" y="8067" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-8231</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>3357</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="b55f0c04-808d-4605-bf84-64b82fe17b4f">
+      <ID>Fact Tai Nan</ID>
+      <Name>Fact Tai Nan</Name>
+      <DimensionID>Fact Tai Nan</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c828a575-18ab-4394-bf93-0d3f99e326b8">
+          <AttributeID>Tai Nan Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="10afa568-18a5-4fea-801b-9916b7bdc74e">
+          <AttributeID>Phuong Tien Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="08f26460-472d-4aca-a234-da0f24cfe8d6">
+          <AttributeID>Nguyen Nhan Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d8a300a2-0657-4aa5-9d4e-bbe1daa1d366">
+          <AttributeID>Dieu Kien Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="348d839f-6181-4f22-b0fe-c10135062545">
+          <AttributeID>Thoi Tiet Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7e9bcf0e-5cc7-4e44-ab18-0a4093cd1d74">
+          <AttributeID>Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3cb0bf21-5398-45e6-acdf-e55e3730a6d8">
+          <AttributeID>Hinh Thuc Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="13373abc-9c01-4b57-af57-6107d5b1122a">
+          <AttributeID>Muc Do Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ca98516b-5e99-4dec-a6cb-bb0e6592a8ca">
+          <AttributeID>Loai Duong Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="de74adce-45a4-4805-b514-519330dc306a">
+          <AttributeID>Dia Diem Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="15907387-25e9-41d8-8b82-e93ae0ef0a35">
+          <AttributeID>Gio Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="a019e6b0-6204-4d92-a021-c135ccc1718b">
+      <ID>Dim Phuong Tien</ID>
+      <Name>Dim Phuong Tien</Name>
+      <DimensionID>Dim Phuong Tien</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="39fe461c-1973-4fb6-b0d9-8a6795326660">
+          <AttributeID>Phuong Tien Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="790c0b0b-248a-4f2f-be4e-61034b1eb60e">
+          <AttributeID>Nhom PT</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="37b22c12-0a3c-4fda-ab30-49ee77c22eaa">
+      <ID>Dim Nguyen Nhan</ID>
+      <Name>Dim Nguyen Nhan</Name>
+      <DimensionID>Dim Nguyen Nhan</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c1d99580-5122-40a6-8b91-994fdf18c826">
+          <AttributeID>Nguyen Nhan Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1b04f26f-5797-4d61-8a12-823a6538da74">
+          <AttributeID>Loi Goc</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="df0eff41-82f5-487a-bfd3-c3ea630302bb">
+          <AttributeID>Nhom Loi</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="9f2f3bef-dc7a-4bef-bc04-24b1242b7c21">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="5276e1bb-67b2-4474-b076-4b57738a5914">
+      <ID>Dim Dieu Kien Duong</ID>
+      <Name>Dim Dieu Kien Duong</Name>
+      <DimensionID>Dim Dieu Kien Duong</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c18c8ed5-b77b-4a3d-a73e-2f8bd7329c8e">
+          <AttributeID>Dieu Kien Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8a45dc1a-a84c-40b8-91ce-ed2a0362e894">
+          <AttributeID>Dang Duong</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a131e0f6-f199-4e9b-9b5b-a8dbf98e5187">
+          <AttributeID>Mat Duong</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ac22c897-7fe5-417a-a6f0-290e6c11d01b">
+          <AttributeID>Mat Do</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ea2085b9-6fdf-4e4f-9754-769ac3089734">
+      <ID>Dim Thoi Tiet</ID>
+      <Name>Dim Thoi Tiet</Name>
+      <DimensionID>Dim Thoi Tiet</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1efb4c73-6549-4313-8144-0f48ea93625e">
+          <AttributeID>Thoi Tiet Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a3eb68e0-4787-4d01-9782-bd4201d00176">
+          <AttributeID>Thoi Tiet Goc</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9efd15c5-833f-450a-8239-140848696cda">
+          <AttributeID>Nhom Thoi Tiet</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="6799296b-bac3-48ad-9875-378f55c0ff83">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="665eb52b-454e-47af-aa0b-2fecfdf47b6c">
+      <ID>Dim Thoi Gian</ID>
+      <Name>Dim Thoi Gian</Name>
+      <DimensionID>Dim Thoi Gian</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ba8b87d5-aaaa-4e71-bc9e-a090b4bcfe01">
+          <AttributeID>Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="878c3310-c562-4799-b699-7e591dcbc59f">
+          <AttributeID>Nam</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="053cdabd-41cf-4427-a0a0-f256c74a27e4">
+          <AttributeID>Ngay</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c9d190ff-8ab6-4284-9e98-2ecdde83655e">
+          <AttributeID>Thang</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="76712dfd-9283-4960-ab0c-9d036fb06520">
+          <AttributeID>Quy</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5f389828-74fc-4389-b03c-f13658e789d9">
+          <AttributeID>Thu</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="391fb339-2695-4a25-b040-f161446e21bb">
+          <AttributeID>Cuoi Tuan</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="f63d99f6-098f-493f-83ca-bc2c11aae8a2">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="bf2e7e56-9fb8-408e-a1ed-296c4a45cd20">
+      <ID>Dim Hinh Thuc Va Cham</ID>
+      <Name>Dim Hinh Thuc Va Cham</Name>
+      <DimensionID>Dim Hinh Thuc Va Cham</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="9931c1e5-ae7b-480c-9ebf-7da2f6063221">
+          <AttributeID>Hinh Thuc Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="69d02163-f022-420d-9887-393d3f0cddca">
+          <AttributeID>Hinh Thuc</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="de2e4dd4-9692-46a7-a52c-848841d03048">
+      <ID>Dim Muc Do</ID>
+      <Name>Dim Muc Do</Name>
+      <DimensionID>Dim Muc Do</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c10fe31f-bc46-4297-9645-b3f2833057f5">
+          <AttributeID>Muc Do Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c173a778-5598-4754-8bc4-a071d447bc35">
+          <AttributeID>Muc Do2</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="038e714e-cc8e-47fe-b9fb-f3e21a151284">
+          <AttributeID>Muc Do3</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="bc15c730-378a-4176-aafd-d16cd53cf2f8">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="17b2d3ec-ec23-4fd1-a45c-5f90bc4c567f">
+      <ID>Dim Loai Duong</ID>
+      <Name>Dim Loai Duong</Name>
+      <DimensionID>Dim Loai Duong</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="0143e62d-9f2e-435a-8844-5bf205be4163">
+          <AttributeID>Loai Duong Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="becb37de-a63b-44c1-ae9e-03e2d3aa77dd">
+          <AttributeID>Loai Duong Goc</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bb697a83-c128-47b5-9fba-3062da7983bc">
+          <AttributeID>Nhom Duong</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="512b2a92-0968-43c2-997c-51d25480ea47">
+          <AttributeID>Noi Thi</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="bea54736-71ef-4163-8e91-9ca25bbce71a">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="8b0cce39-a898-479e-8a5c-198515e87de7">
+      <ID>Dim Dia Diem</ID>
+      <Name>Dim Dia Diem</Name>
+      <DimensionID>Dim Dia Diem</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="83107e93-bef7-4f3b-afbf-062ad7ddf012">
+          <AttributeID>Dia Diem Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ff3fe32b-5cd9-41af-90af-2377e2b97ee5">
+          <AttributeID>Tinh</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="722b0f41-4aea-46f7-8505-ad4590f021ca">
+          <AttributeID>Vung</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="95c40cc6-9325-420a-afa3-5f5d10de0fc2">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="8429c6a4-5298-4e2f-9495-59c6cddbb32e">
+      <ID>Dim Gio</ID>
+      <Name>Dim Gio</Name>
+      <DimensionID>Dim Gio</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="99200004-0fb3-4186-9404-a7756ed1a0ca">
+          <AttributeID>Gio Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7635b5e1-f61d-4fe8-9c2b-63dfdd7b3075">
+          <AttributeID>Khung Gio</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="33182a38-279c-4a2a-be42-6b94ffef953d">
+          <AttributeID>Ban Dem</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="0d2a9ca2-dca4-479d-839f-736ca38876df">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="85e9938c-1ec5-43d7-b101-d97ce278be7f">
+      <ID>Fact Tai Nan</ID>
+      <Name>Fact Tai Nan</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="791b61a0-59f6-468f-83d1-b4bbb677dc2a">
+          <ID>So Nguoi Chet</ID>
+          <Name>So Nguoi Chet</Name>
+          <Source dwd:design-time-name="24e9385d-3e23-46e6-bc6f-f80a6853fa10">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d2782a4b-add9-41b2-adc0-41785bf5a577">
+              <TableID>dw_FactTaiNan</TableID>
+              <ColumnID>SoNguoiChet</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="014d7c37-524d-44d4-8b4e-844213083745">
+          <ID>So Nguoi Bi Thuong</ID>
+          <Name>So Nguoi Bi Thuong</Name>
+          <Source dwd:design-time-name="5a67e60d-32bc-4112-9642-847d26b49613">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="82673c65-849f-4122-9024-e5052c4504e3">
+              <TableID>dw_FactTaiNan</TableID>
+              <ColumnID>SoNguoiBiThuong</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2fb07542-ffbd-41c3-b45c-2624dffd8138">
+          <ID>So Thuong Nang</ID>
+          <Name>So Thuong Nang</Name>
+          <Source dwd:design-time-name="306144ca-f0bc-478a-a84a-5199e7ef72a0">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7289c9d1-a46f-4d61-b816-c98cc5850115">
+              <TableID>dw_FactTaiNan</TableID>
+              <ColumnID>SoThuongNang</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cabe8b96-7e01-4ace-8365-cfbe51b619e9">
+          <ID>So Vu</ID>
+          <Name>So Vu</Name>
+          <Source dwd:design-time-name="a8e463b5-d967-4e9c-91dd-2ebcdab6229b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3809579e-61ca-402e-b2ee-cb9e1313edf9">
+              <TableID>dw_FactTaiNan</TableID>
+              <ColumnID>SoVu</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="a1a77d84-1c3a-4eb9-bb8d-8105db63514c">
+          <CubeDimensionID>Fact Tai Nan</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b0e81057-47e9-41ee-9959-12dd45e43bf0">
+              <AttributeID>Tai Nan Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b9a156c9-9984-437e-b040-5f035b29e2da">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="65b1d4db-57dc-434a-a750-22569fbb3434">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>TaiNanKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="45997bbd-e6dc-410c-84fa-779b7ab671f7">
+          <CubeDimensionID>Dim Phuong Tien</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b954bc59-425a-4ba9-afac-af979ea96671">
+              <AttributeID>Phuong Tien Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1f79818a-e6ac-4049-b0bc-d2aa23167403">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ed04d944-fd0e-4f50-8a2d-fad58e374336">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>PhuongTienKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fb94956a-d83a-4508-8529-146248225d9e">
+          <CubeDimensionID>Dim Nguyen Nhan</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bcc22ad9-e583-444e-927a-af538ff66789">
+              <AttributeID>Nguyen Nhan Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ea9eb767-f224-402e-a7da-412982bce636">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="82de17ce-2907-45b1-93b0-13f3c60a2126">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>NguyenNhanKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e9cc106b-2b79-4106-b68e-27f8d058a6c9">
+          <CubeDimensionID>Dim Dieu Kien Duong</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9be5d3ef-f360-492d-8d2b-d381bea84b44">
+              <AttributeID>Dieu Kien Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="89a6173b-88ad-44a7-98d0-a56af05fbe66">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="281d15c6-f2fc-4929-a6da-cccaa4744a89">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>DieuKienKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f0830cf1-dc4c-4fed-b714-809bd0e69489">
+          <CubeDimensionID>Dim Thoi Tiet</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="961ccbf9-204a-45ec-8d7f-5fe0be723099">
+              <AttributeID>Thoi Tiet Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="08298149-4fca-4645-815e-57eb691df082">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8dfba30d-5ed0-49db-b6ba-c3e09fe86860">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>ThoiTietKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="009fc32d-92bb-4bcb-80a2-833d684e0a66">
+          <CubeDimensionID>Dim Thoi Gian</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0eddd7f2-2871-4505-9cdb-fd4748ebe73f">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3a3bac37-9652-4d6b-9499-47accfa1b822">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7ac19917-09be-4564-9bec-9d9a3f3af5ea">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>DateKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1f71d048-2c3d-4c7c-a05c-6eeffefa3e3b">
+          <CubeDimensionID>Dim Hinh Thuc Va Cham</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b63a44ed-3b4d-45f4-9eb2-e49c342f6f5f">
+              <AttributeID>Hinh Thuc Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="19695927-4477-47b8-98d9-bb5903901077">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="48abf530-8a7e-4fb9-bb74-9395bf6473f6">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>HinhThucKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8432dcf3-c7bf-4703-83d2-800d301b3c12">
+          <CubeDimensionID>Dim Muc Do</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c68447a6-ea5d-4393-b9d6-ea8ea57d893b">
+              <AttributeID>Muc Do Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6b7c67a8-2727-4455-925d-c312b9022fa3">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="771bcdb2-60d9-40b8-a6e2-b3a746e75259">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>MucDoKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d28b223e-b49b-4004-9a9d-eafa5ee60a78">
+          <CubeDimensionID>Dim Loai Duong</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="18819c17-5e46-4852-86b1-a1fe8ed0c574">
+              <AttributeID>Loai Duong Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f48b5219-2650-4bbe-8dfe-a40aa5b5638b">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="82a844d9-4395-468e-92d1-3e4aa301dd17">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>LoaiDuongKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="888f44f1-f08b-47cc-ad17-b593a640e71d">
+          <CubeDimensionID>Dim Dia Diem</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8f929b2b-0fd1-46b8-8478-2c15f4db106a">
+              <AttributeID>Dia Diem Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6faa1c75-c47d-43b7-9835-1ecf67ee3c4d">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6f73634a-67b6-4fbf-a75c-81e4753517ca">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>DiaDiemKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fc658743-2846-406b-9631-0ae969871c9e">
+          <CubeDimensionID>Dim Gio</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f3d955b9-99a1-49b4-918b-87a630458c96">
+              <AttributeID>Gio Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b1130a42-2810-4b4d-b505-7246a0b1f1ae">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="522fc5cc-0103-4ba6-ac8d-cf85526960c6">
+                    <TableID>dw_FactTaiNan</TableID>
+                    <ColumnID>GioKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="23abec1c-0ec7-4e6a-a03d-6be945261931">
+    <DataSourceViewID>Tai Nan GT DW</DataSourceViewID>
+  </Source>
+</Cube>

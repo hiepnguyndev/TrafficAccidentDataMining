@@ -1,0 +1,387 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="bb44c2f7-b2dc-4697-9ff1-3d6f709db96a" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Tai Nan GT DW</ID>
+  <Name>Tai Nan GT DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Tai Nan GT DW</DataSourceID>
+  <Schema>
+    <xs:schema id="Tai_x0020_Nan_x0020_GT_x0020_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Tai_x0020_Nan_x0020_GT_x0020_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="d860a00a-e2e0-4c6f-85ac-9029769b44e3">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dw_DimDiaDiem" msprop:DbTableName="DimDiaDiem" msprop:FriendlyName="DimDiaDiem" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="2441ac5e-db18-4c4a-b0f6-8622c7f83669">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DiaDiemKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="DiaDiemKey" msprop:DbColumnName="DiaDiemKey" msprop:design-time-name="f5cfafc9-d9a5-4126-98a6-be699f27d96e" type="xs:int" />
+                  <xs:element name="Tinh" msprop:FriendlyName="Tinh" msprop:DbColumnName="Tinh" msprop:design-time-name="8afb33f2-d9f6-4810-b301-e696fff3e886" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Vung" msprop:FriendlyName="Vung" msprop:DbColumnName="Vung" msprop:design-time-name="bd0f7a26-b2fe-44b2-97e1-b7cd0ee7fa0a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimDieuKienDuong" msprop:DbTableName="DimDieuKienDuong" msprop:FriendlyName="DimDieuKienDuong" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="a6ea7d2e-b9b0-436b-8981-f2d983b5a579">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DieuKienKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="DieuKienKey" msprop:DbColumnName="DieuKienKey" msprop:design-time-name="ad9be863-29ee-42a6-a823-dbc840fccfed" type="xs:int" />
+                  <xs:element name="DangDuong" msprop:FriendlyName="DangDuong" msprop:DbColumnName="DangDuong" msprop:design-time-name="c7b324bc-3827-44f9-b7e1-f1a5487e308d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MatDuong" msprop:FriendlyName="MatDuong" msprop:DbColumnName="MatDuong" msprop:design-time-name="cc268de6-abd1-40e9-b5d3-6d44646b5566" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MatDo" msprop:FriendlyName="MatDo" msprop:DbColumnName="MatDo" msprop:design-time-name="c31fdfd9-016d-4f2a-b348-684a66227356" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimGio" msprop:DbTableName="DimGio" msprop:FriendlyName="DimGio" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="f7f77464-f986-48ef-ba1f-e67c33215b28">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="GioKey" msprop:FriendlyName="GioKey" msprop:DbColumnName="GioKey" msprop:design-time-name="8f6b3259-061d-4f66-800d-a5b834b9fcbc" type="xs:int" />
+                  <xs:element name="KhungGio" msprop:FriendlyName="KhungGio" msprop:DbColumnName="KhungGio" msprop:design-time-name="f838ae38-de40-4958-b1ce-187b2be35567" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BanDem" msprop:FriendlyName="BanDem" msprop:DbColumnName="BanDem" msprop:design-time-name="5083f53a-7bdd-46ab-9396-61b8d5826801" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimHinhThucVaCham" msprop:DbTableName="DimHinhThucVaCham" msprop:FriendlyName="DimHinhThucVaCham" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="f58da9ba-da3b-4595-8003-eb802568128c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="HinhThucKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="HinhThucKey" msprop:DbColumnName="HinhThucKey" msprop:design-time-name="34879152-0749-4407-8735-b0f5821f3a72" type="xs:int" />
+                  <xs:element name="HinhThuc" msprop:FriendlyName="HinhThuc" msprop:DbColumnName="HinhThuc" msprop:design-time-name="74820725-2768-406d-be17-ce8f56fd6729" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimLoaiDuong" msprop:DbTableName="DimLoaiDuong" msprop:FriendlyName="DimLoaiDuong" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="eed1f07b-8812-4d1f-82b9-3a00170e2dd7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="LoaiDuongKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="LoaiDuongKey" msprop:DbColumnName="LoaiDuongKey" msprop:design-time-name="03d81c85-00cf-441c-a338-95c7cbf6f40b" type="xs:int" />
+                  <xs:element name="LoaiDuongGoc" msprop:FriendlyName="LoaiDuongGoc" msprop:DbColumnName="LoaiDuongGoc" msprop:design-time-name="db23e8f5-dfff-4d67-81c4-85919471bd85" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NhomDuong" msprop:FriendlyName="NhomDuong" msprop:DbColumnName="NhomDuong" msprop:design-time-name="89d8adeb-1ccc-424d-8378-7c53116b3879" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NoiThi" msprop:FriendlyName="NoiThi" msprop:DbColumnName="NoiThi" msprop:design-time-name="5cd123af-a8bb-4e8d-875c-5fc3c21e81f8" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimMucDo" msprop:DbTableName="DimMucDo" msprop:FriendlyName="DimMucDo" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="415731da-ee88-4889-8644-1014c1334bf5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MucDoKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="MucDoKey" msprop:DbColumnName="MucDoKey" msprop:design-time-name="42afa2ff-16fb-478c-b479-e1b317dd7769" type="xs:int" />
+                  <xs:element name="PhanLoaiGoc" msprop:FriendlyName="PhanLoaiGoc" msprop:DbColumnName="PhanLoaiGoc" msprop:design-time-name="1582907c-c2f5-45b7-ad18-32b7f307fea9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MucDo2" msprop:FriendlyName="MucDo2" msprop:DbColumnName="MucDo2" msprop:design-time-name="e2fed8e3-caea-4f40-967b-a889681219ce" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MucDo3" msprop:FriendlyName="MucDo3" msprop:DbColumnName="MucDo3" msprop:design-time-name="98f8a206-c87b-4165-86db-9b194f001f90" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimNguyenNhan" msprop:DbTableName="DimNguyenNhan" msprop:FriendlyName="DimNguyenNhan" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="d245bfe6-2122-4000-ac9b-4ab6167dab73">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="NguyenNhanKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="NguyenNhanKey" msprop:DbColumnName="NguyenNhanKey" msprop:design-time-name="c11592d8-a0fb-4db0-b609-747eb9a5abc9" type="xs:int" />
+                  <xs:element name="LoiGoc" msprop:FriendlyName="LoiGoc" msprop:DbColumnName="LoiGoc" msprop:design-time-name="6b027d6d-ceeb-4995-a38f-b91cdf2125d3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="500" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NhomLoi" msprop:FriendlyName="NhomLoi" msprop:DbColumnName="NhomLoi" msprop:design-time-name="e7e9cb72-67e1-45ff-8ef2-262ce566cd25" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimPhuongTien" msprop:DbTableName="DimPhuongTien" msprop:FriendlyName="DimPhuongTien" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="5bb71a64-d948-4491-ba83-2f7a258d3cdd">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PhuongTienKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="PhuongTienKey" msprop:DbColumnName="PhuongTienKey" msprop:design-time-name="63613dd1-19cc-4b83-923b-1261a8018ef8" type="xs:int" />
+                  <xs:element name="NhomPT" msprop:FriendlyName="NhomPT" msprop:DbColumnName="NhomPT" msprop:design-time-name="a33ccf7a-4686-4c35-a75a-d7b85b29adee" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimThoiGian" msprop:DbTableName="DimThoiGian" msprop:FriendlyName="DimThoiGian" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="84f58d7c-139a-4287-8c4a-e7a6ccbf9d16">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="ec4a0bac-0ccc-425e-91b0-ee23ea7e14c6" type="xs:int" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="90609924-05a0-44b3-89ab-8d200f6e960f" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="22470014-464f-45e3-9f3a-fb00a47351eb" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="4b6efb83-77f5-47c0-a7f9-d2404abaf3b1" type="xs:int" minOccurs="0" />
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="0cd5bde8-c428-4869-93fc-aa7327fb6d76" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thu" msprop:FriendlyName="Thu" msprop:DbColumnName="Thu" msprop:design-time-name="9e0c3963-3112-43ad-90bb-32581696cc2b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CuoiTuan" msprop:FriendlyName="CuoiTuan" msprop:DbColumnName="CuoiTuan" msprop:design-time-name="9bc0309d-4f32-41c7-bf0f-a60425ad1054" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_DimThoiTiet" msprop:DbTableName="DimThoiTiet" msprop:FriendlyName="DimThoiTiet" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="f7226efb-8e7a-405e-9667-0c0f95071ab1">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ThoiTietKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ThoiTietKey" msprop:DbColumnName="ThoiTietKey" msprop:design-time-name="8ef8d7d7-9760-4c12-b20d-40f79a53c038" type="xs:int" />
+                  <xs:element name="ThoiTietGoc" msprop:FriendlyName="ThoiTietGoc" msprop:DbColumnName="ThoiTietGoc" msprop:design-time-name="b8caf3a5-0317-4db5-8cf0-a5bff56b26e3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NhomThoiTiet" msprop:FriendlyName="NhomThoiTiet" msprop:DbColumnName="NhomThoiTiet" msprop:design-time-name="d9cbccfb-6009-4f64-b6d6-60aa88c88e52" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_FactTaiNan" msprop:DbTableName="FactTaiNan" msprop:FriendlyName="FactTaiNan" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="52ac3d6a-f2dd-43b0-af39-e6dbcd680065">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TaiNanKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="TaiNanKey" msprop:DbColumnName="TaiNanKey" msprop:design-time-name="9504e99e-a9b2-452d-9f06-f5c800cd61f9" type="xs:int" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="8bc99e83-c9a3-4362-b719-a34a2f432ce3" type="xs:int" minOccurs="0" />
+                  <xs:element name="GioKey" msprop:FriendlyName="GioKey" msprop:DbColumnName="GioKey" msprop:design-time-name="3e8564f8-0b4e-421a-86a2-05645c8b8e7a" type="xs:int" minOccurs="0" />
+                  <xs:element name="DiaDiemKey" msprop:FriendlyName="DiaDiemKey" msprop:DbColumnName="DiaDiemKey" msprop:design-time-name="f0708f3a-2cbe-46e3-9156-c519d4b35758" type="xs:int" minOccurs="0" />
+                  <xs:element name="LoaiDuongKey" msprop:FriendlyName="LoaiDuongKey" msprop:DbColumnName="LoaiDuongKey" msprop:design-time-name="bce36127-04f1-476e-8f95-503a208ac434" type="xs:int" minOccurs="0" />
+                  <xs:element name="PhuongTienKey" msprop:FriendlyName="PhuongTienKey" msprop:DbColumnName="PhuongTienKey" msprop:design-time-name="e96cacee-e815-4aae-bf6f-81b55a8f7e42" type="xs:int" minOccurs="0" />
+                  <xs:element name="HinhThucKey" msprop:FriendlyName="HinhThucKey" msprop:DbColumnName="HinhThucKey" msprop:design-time-name="a0659416-0d81-466a-a78b-29f1bcfbea6f" type="xs:int" minOccurs="0" />
+                  <xs:element name="ThoiTietKey" msprop:FriendlyName="ThoiTietKey" msprop:DbColumnName="ThoiTietKey" msprop:design-time-name="2dd89ea1-b074-47d1-815a-41091515a8d3" type="xs:int" minOccurs="0" />
+                  <xs:element name="NguyenNhanKey" msprop:FriendlyName="NguyenNhanKey" msprop:DbColumnName="NguyenNhanKey" msprop:design-time-name="ea6ac0ab-3d47-4d59-b378-9a6faea06a03" type="xs:int" minOccurs="0" />
+                  <xs:element name="DieuKienKey" msprop:FriendlyName="DieuKienKey" msprop:DbColumnName="DieuKienKey" msprop:design-time-name="73a4470d-fbe7-4def-aff1-a718ba21336c" type="xs:int" minOccurs="0" />
+                  <xs:element name="MucDoKey" msprop:FriendlyName="MucDoKey" msprop:DbColumnName="MucDoKey" msprop:design-time-name="7bc3cb76-62ca-4a75-88be-4abbed13f9f8" type="xs:int" minOccurs="0" />
+                  <xs:element name="SoNguoiChet" msprop:FriendlyName="SoNguoiChet" msprop:DbColumnName="SoNguoiChet" msprop:design-time-name="6ae512db-7bc4-437f-8fef-a86be3072732" type="xs:int" minOccurs="0" />
+                  <xs:element name="SoNguoiBiThuong" msprop:FriendlyName="SoNguoiBiThuong" msprop:DbColumnName="SoNguoiBiThuong" msprop:design-time-name="b3e88b7a-f420-41c6-904e-a670ade75a8e" type="xs:int" minOccurs="0" />
+                  <xs:element name="SoThuongNang" msprop:FriendlyName="SoThuongNang" msprop:DbColumnName="SoThuongNang" msprop:design-time-name="d27ecb55-f405-4b67-80f2-31bed864d4f2" type="xs:int" minOccurs="0" />
+                  <xs:element name="SoVu" msprop:FriendlyName="SoVu" msprop:DbColumnName="SoVu" msprop:design-time-name="9344dcdf-4085-4f1a-b9a2-0feca43db5c9" type="xs:int" minOccurs="0" />
+                  <xs:element name="NguonFile" msprop:FriendlyName="NguonFile" msprop:DbColumnName="NguonFile" msprop:design-time-name="49033501-bdaa-4f84-a4d7-02bd81389001" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="40" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimDiaDiem" />
+          <xs:field xpath="DiaDiemKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimDieuKienDuong_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimDieuKienDuong" />
+          <xs:field xpath="DieuKienKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimGio_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimGio" />
+          <xs:field xpath="GioKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimHinhThucVaCham_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimHinhThucVaCham" />
+          <xs:field xpath="HinhThucKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimLoaiDuong_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimLoaiDuong" />
+          <xs:field xpath="LoaiDuongKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimMucDo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimMucDo" />
+          <xs:field xpath="MucDoKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimNguyenNhan_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimNguyenNhan" />
+          <xs:field xpath="NguyenNhanKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimPhuongTien_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimPhuongTien" />
+          <xs:field xpath="PhuongTienKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimThoiGian_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimThoiGian" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="dw_DimThoiTiet_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_DimThoiTiet" />
+          <xs:field xpath="ThoiTietKey" />
+        </xs:unique>
+        <xs:unique name="dw_FactTaiNan_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="TaiNanKey" />
+        </xs:unique>
+        <xs:keyref name="FK__FactTaiNa__GioKe__619B8048" refer="dw_DimGio_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="GioKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__DiaDi__628FA481" refer="Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="DiaDiemKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__LoaiD__6383C8BA" refer="dw_DimLoaiDuong_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="LoaiDuongKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__MucDo__693CA210" refer="dw_DimMucDo_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="MucDoKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__HinhT__656C112C" refer="dw_DimHinhThucVaCham_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="HinhThucKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__DateK__60A75C0F" refer="dw_DimThoiGian_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__ThoiT__66603565" refer="dw_DimThoiTiet_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="ThoiTietKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__DieuK__68487DD7" refer="dw_DimDieuKienDuong_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="DieuKienKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__Nguye__6754599E" refer="dw_DimNguyenNhan_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="NguyenNhanKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__FactTaiNa__Phuon__6477ECF3" refer="dw_DimPhuongTien_Constraint1">
+          <xs:selector xpath=".//dw_FactTaiNan" />
+          <xs:field xpath="PhuongTienKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Tai_x0020_Nan_x0020_GT_x0020_DW xmlns="" />
+  </Schema>
+</DataSourceView>

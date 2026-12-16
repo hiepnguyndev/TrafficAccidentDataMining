@@ -1,0 +1,286 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="fb07b163-3009-4fd0-9456-d091c0a3f5ea" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Tai Nan</ID>
+  <Name>Fact Tai Nan</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="b8f0cb0e-ee9b-42bf-a30b-7d67badedbcd">
+    <DataSourceViewID>Tai Nan GT DW</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="39187492-4035-4143-961d-6938fb8d91e4">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="79152362-59ac-4322-bc1c-2d82bb8a1f6a">
+      <ID>Tai Nan Key</ID>
+      <Name>Tai Nan Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3b3c6057-c445-4f15-b2fe-59d7f8fe1c42">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="164939db-d338-4f93-a593-b122c5cd920d">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>TaiNanKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="966cd1cf-a1ba-424f-ae90-a9db7c44d155">
+          <AttributeID>Phuong Tien Key</AttributeID>
+          <Name>Phuong Tien Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ffb8f586-eee3-4c9d-a68c-4da4639dd2ec">
+          <AttributeID>Nguyen Nhan Key</AttributeID>
+          <Name>Nguyen Nhan Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e6d7b1f5-53b2-486f-bbe1-35d3695ddd72">
+          <AttributeID>Dieu Kien Key</AttributeID>
+          <Name>Dieu Kien Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a38439af-1e28-41a2-975c-3d43e581ec3f">
+          <AttributeID>Thoi Tiet Key</AttributeID>
+          <Name>Thoi Tiet Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c93d4646-c1ec-49e3-9e52-d9ffe0b5312d">
+          <AttributeID>Date Key</AttributeID>
+          <Name>Date Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c05421f7-bfc7-4261-ad33-0733b96453e2">
+          <AttributeID>Hinh Thuc Key</AttributeID>
+          <Name>Hinh Thuc Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="412ccef5-80b9-40e7-a07f-001f8fbb4f08">
+          <AttributeID>Muc Do Key</AttributeID>
+          <Name>Muc Do Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="80d753a9-dd14-40a8-b407-f2321833f621">
+          <AttributeID>Loai Duong Key</AttributeID>
+          <Name>Loai Duong Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="28374105-cb43-4aef-a785-57cb2557d6fc">
+          <AttributeID>Dia Diem Key</AttributeID>
+          <Name>Dia Diem Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="30c22f1a-127b-40f5-9b9d-2a10efce56bd">
+          <AttributeID>Gio Key</AttributeID>
+          <Name>Gio Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5cd4b897-cea4-4acb-af02-e33b41c47414">
+      <ID>Phuong Tien Key</ID>
+      <Name>Phuong Tien Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="aae03386-72c6-4f1b-b6b2-2859ac7b806e">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8e533497-7549-44f9-bc70-a317b3177dee">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>PhuongTienKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3fd3549f-18e1-4cc3-91ef-9215f31d830b">
+      <ID>Nguyen Nhan Key</ID>
+      <Name>Nguyen Nhan Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c12f1dca-3cab-40d7-bf7b-bff77e253080">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3553f238-7b9a-418c-ab89-acbbae43cbba">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>NguyenNhanKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bdfe4429-38a8-4271-aed1-59d59ab56660">
+      <ID>Dieu Kien Key</ID>
+      <Name>Dieu Kien Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="83919270-8d3e-4448-9bf9-1afe88b43692">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b90b8708-3230-4b0b-9a8b-92628e6f1993">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>DieuKienKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="858a7d97-8340-4a17-b331-ca2e9a2fcaab">
+      <ID>Thoi Tiet Key</ID>
+      <Name>Thoi Tiet Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="93ee7cd7-7556-4c30-b9c0-a7f51382b47d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="30524ecb-3bf4-4f21-ab7e-4078c1061765">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>ThoiTietKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="570e1b2f-ab8f-43a3-b134-0767857ff478">
+      <ID>Date Key</ID>
+      <Name>Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1b0c7a40-d1e9-4146-b9b5-48b667200303">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f35f8e2c-c3e8-4608-9b59-03ddff44f68c">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>DateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="183dc6f5-3014-4ee7-9750-d95e20cf79a2">
+      <ID>Hinh Thuc Key</ID>
+      <Name>Hinh Thuc Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="26d509cc-c77d-4ba9-9d50-52f6673a967d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="964f01cc-9d60-4db0-be71-9e5bc39dbc9d">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>HinhThucKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="17b21459-b826-487f-96bc-3ac9432a3f7c">
+      <ID>Muc Do Key</ID>
+      <Name>Muc Do Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fa80e44d-bd1a-4c85-b68e-549dce5828ef">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="70e8756b-bdda-46ed-84ba-8ba6a64dca94">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>MucDoKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0f524d0d-78ff-42ab-afcc-9c63dbdfb5cf">
+      <ID>Loai Duong Key</ID>
+      <Name>Loai Duong Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="152d9983-daea-48e8-a66b-bfcaecb02059">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5d40edd4-ce4e-41b5-9bad-79d1bbb5a722">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>LoaiDuongKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fa85df12-cff2-4489-8e9f-dacffe2fe11f">
+      <ID>Dia Diem Key</ID>
+      <Name>Dia Diem Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e5616a47-93a9-41c1-a47c-cc5f43c8b6d9">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="48c9c4e4-6aa9-4c68-b800-8d81e3d01951">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>DiaDiemKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3351d63e-eeb5-424c-b0e2-477e99819d5e">
+      <ID>Gio Key</ID>
+      <Name>Gio Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4476f190-d49e-4aa4-a489-86799db067d5">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cfb2f173-618b-4839-9ad2-29fe182edc0c">
+            <TableID>dw_FactTaiNan</TableID>
+            <ColumnID>GioKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

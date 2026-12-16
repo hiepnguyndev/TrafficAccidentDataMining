@@ -1,0 +1,131 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>TaiNanGT_OLAP</Database>
+    <Server>localhost\DWDM</Server>
+    <ConnectionString>Data Source=localhost\DWDM;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>aBHpXN1ecH3tja9vVOatDu/2Uto=12/16/2026 3:45:42 PM12/16/2026 3:45:42 PM</TimeStamp>
+        <ID>
+          <String>Tai Nan GT DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>EleGKntGsQ3BXF90gt82nmYr6Ik=12/16/2026 3:48:51 PM12/16/2026 3:48:50 PM</TimeStamp>
+        <ID>
+          <String>Tai Nan GT DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>A0jwzZqx5W6KYLefyaslhlZ5isY=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Phuong Tien</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>m/qHjyFLkWGWSgLZSJbnN+frxYc=12/16/2026 4:08:38 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Nguyen Nhan</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>dGUDOyCngZ67Xr3HmN4rwukppbk=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Dieu Kien Duong</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>xKx0FDxm/v+kSaL6Q6vwzqbB1Bc=12/16/2026 4:05:48 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Thoi Tiet</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>fCrItyDLY5OhmKneaLAuyJHuc84=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Thoi Gian</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>qvADDYuIfSygHEMrC7Qcf20abf8=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Hinh Thuc Va Cham</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>tGWFJU7ePtJVZTs3/OWHK7uFeEw=12/16/2026 4:07:08 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Muc Do</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>GtL24+DjllMJosfaPODLQ/YTmhc=12/16/2026 4:05:14 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Loai Duong</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>MdsBiV/xHrRZH4H4b07DFWipqhU=12/16/2026 4:02:55 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Dia Diem</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>4T9s64JyTKuwpHdwcSyoes/krJM=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Gio</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>ekUTHe5kCKB8pfpznU+lMi64NfY=12/16/2026 3:50:12 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Fact Tai Nan</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>KMKy5z76a9BRdqN/ayHYDRzGxOc=12/16/2026 4:11:19 PM12/16/2026 3:50:12 PMbfw2+SCIsjukO6HdIm0I1647ySU=12/16/2026 3:50:12 PM12/16/2026 3:50:12 PM</TimeStamp>
+        <ID>
+          <String>Tai Nan GT DW</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>96b5b6GY3TV4NMENl5ovlhsLKSs=12/16/2026 3:40:48 PM12/16/2026 3:40:48 PM</TimeStamp>
+      <ID>
+        <String>TaiNanGT_OLAP</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-12-16T09:12:30.776667Z</LastDeployed>
+</DeploymentSnapshot>
